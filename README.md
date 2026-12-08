@@ -1,2 +1,2 @@
 # frogs-live
-Live Bitcoin Frogs floor/volume/BTC stats from Satflow, refreshed every 30 min via GitHub Actions
+Every 30 min, GitHub Actions pulls Bitcoin Frogs floor, listed count, volume and BTC price from Satflow into data/live.json. The Bitcoin Frogs Universe page reads that file.

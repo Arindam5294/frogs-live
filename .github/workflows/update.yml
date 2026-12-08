@@ -1,0 +1,20 @@
+name: frogs-live
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: frogs-live
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p data && python3 update.py
+      - run: |
+          git config user.name "frogs-bot"
+          git config user.email "frogs-bot@users.noreply.github.com"
+          git add data/live.json
+          git diff --cached --quiet || git commit -m "live data $(date -u +%H:%M)"
+          git push
