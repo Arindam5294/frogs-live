@@ -1,13 +1,13 @@
 {
- "floor": 0.004465,
+ "floor": 0.004455,
  "listed": 182,
- "volume1d": 0.0213916,
- "volume7d": 0.33389753,
+ "volume1d": 0.0289816,
+ "volume7d": 0.3325232,
  "sales7d": 67,
- "change1d": -13.8,
- "change7d": -32.3,
+ "change1d": -1.0,
+ "change7d": -25.5,
  "supply": 10000,
- "btcUsd": 44769,
- "updatedAt": "2026-12-18T05:46:29Z",
+ "btcUsd": 44440,
+ "updatedAt": "2026-12-18T12:09:12Z",
  "source": "https://www.satflow.com/ordinals/bitcoin-frogs"
 }
